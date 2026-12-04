@@ -1,7 +1,7 @@
 {
   "kind": "project",
   "title": "surprise-meter",
-  "gist": "A small world model trained from scratch on a laptop, on nothing but next-frame pixels, and tested the way psychophysics tests a person: a lawful clip against an impossible twin, with observers that know the laws as the yardstick. One of those observers caught a probe that seemed to see more than the model and was putting more light where the ball comes out than the ball has.",
+  "gist": "Does a world model that predicts pixels get surprised by an impossible event the way an infant does? Small models trained on a laptop, tested like a person in a psychophysics lab.",
   "summary": "Lets anyone watch a world model guess each frame in the browser, break its physics with a finger, and see how surprised it is.",
   "repo": "https://github.com/abhaymettu/surprise-meter",
   "hero_image": {
@@ -27,7 +27,7 @@
     }
   ],
   "site": {
-    "blurb": "A world model trained on next-frame pixels, tested with matched lawful and impossible clips against observers that know the laws. A probe of its state seemed to keep a hidden ball in view more than twice as long as the model did, until on a frame where both clips share one state it beat an observer told the answer, 0.78 against 0.66. It was putting 1.4 to 1.8 times the ball's light where the ball comes out.",
+    "blurb": "Does a world model that predicts pixels get surprised by an impossible event? A probe of its state seemed to keep a hidden ball in view for 22 frames against the model's 9, until it beat an observer told the answer, 0.78 against 0.66. It was putting more light where the ball comes out.",
     "group": "ml",
     "field": "ml",
     "eyebrow": "Recurrent world model · trained on pixels · psychophysics · MIT"
