@@ -1,4 +1,4 @@
-# Surprise Meter
+# I tested a world model like an infant, and my probe cheated
 
 Infants look longer at an impossible event than at a lawful one, and that difference in looking is one way developmental psychology asks what a baby expects. Can a world model that predicts pixels be asked the same way? Show it a clip, then an impossible twin of that clip, and see which one costs it more.
 

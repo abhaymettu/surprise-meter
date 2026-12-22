@@ -1,12 +1,12 @@
 {
   "kind": "project",
   "title": "surprise-meter",
-  "gist": "Does a world model that predicts pixels get surprised by an impossible event the way an infant does? Small models trained on a laptop, tested like a person in a psychophysics lab.",
+  "gist": "A small world model watches a ball go behind a wall. Does it still expect the ball to come out? I trained one from scratch on a laptop, tested it the way psychophysics tests a person, and found that my own probe of its memory was fooling me.",
   "summary": "Lets anyone watch a world model guess each frame in the browser, break its physics with a finger, and see how surprised it is.",
   "repo": "https://github.com/abhaymettu/surprise-meter",
   "hero_image": {
-    "light": "results/figures/vanish.png",
-    "alt": "A ball goes behind a slab in a small noisy frame, and an outline of where a linear read of the model's state places the hidden ball is drawn over it."
+    "light": "docs/site-probe.svg",
+    "alt": "Share of clip pairs judged correctly on the first frame that differs, against frames hidden. The probe of the model's state sits above an observer told the exact lawful frame at all 11 delays, which a probe that only remembers cannot do. The model itself is lower and falls to chance."
   },
   "headline_numbers": [
     {
@@ -27,7 +27,7 @@
     }
   ],
   "site": {
-    "blurb": "Does a world model that predicts pixels get surprised by an impossible event? A probe of its state seemed to keep a hidden ball in view for 22 frames against the model's 9, until it beat an observer told the answer, 0.78 against 0.66. It was putting more light where the ball comes out.",
+    "blurb": "A small world model watches a ball go behind a wall. My probe of its state seemed to keep track of the ball for 22 frames against the model's 9. Then it beat an observer told the answer, 0.78 against 0.66, because it was drawing the ball too bright.",
     "group": "ml",
     "field": "ml",
     "eyebrow": "Recurrent world model · trained on pixels · psychophysics · MIT"
