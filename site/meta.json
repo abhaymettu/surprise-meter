@@ -27,7 +27,7 @@
     }
   ],
   "site": {
-    "blurb": "A small world model watches a ball go behind a wall. My probe of its state seemed to keep track of the ball for 22 frames against the model's 9. Then it beat an observer told the answer, 0.78 against 0.66, because it was drawing the ball too bright.",
+    "blurb": "A small world model watches a ball go behind a wall. My probe of its state seemed to keep track of the ball for 22 frames against the model's 9. Then it beat an observer told the answer, 0.78 against 0.66, by drawing the ball too bright, so it can't say how much the state remembers.",
     "group": "ml",
     "field": "ml",
     "eyebrow": "Recurrent world model · trained on pixels · psychophysics · MIT"

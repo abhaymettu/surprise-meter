@@ -4,7 +4,7 @@ Infants look longer at an impossible event than at a lawful one, and that differ
 
 I trained small recurrent world models from scratch on a laptop, on nothing but next-frame pixels from a procedural world of balls and slabs. Then I measured them the way psychophysics measures a person, with matched pairs of clips, thresholds, and observers that know the laws as the yardstick.
 
-A probe of the model's state seemed to keep a hidden ball in view for 22 frames against the model's 9. Then on a frame where both clips share one state, the probe beat an observer told the answer, 0.78 against 0.66. It was putting 1.4 to 1.8 times the ball's light where the ball comes out, so the extra memory was not there.
+A probe of the model's state seemed to keep a hidden ball in view for 22 frames against the model's 9. Then on a frame where both clips share one state, the probe beat an observer told the answer, 0.78 against 0.66. It was putting 1.4 to 1.8 times the ball's light where the ball comes out, so it can win by drawing a brighter ball. It does not tell me how much extra memory the state holds.
 
 ## The deletion test
 
