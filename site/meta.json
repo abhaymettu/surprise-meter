@@ -1,7 +1,7 @@
 {
   "kind": "project",
   "title": "surprise-meter",
-  "gist": "A small world model watches a ball go behind a wall. Does it still expect the ball to come out? I trained one from scratch on a laptop, tested it the way psychophysics tests a person, and found that my own probe of its memory was fooling me.",
+  "gist": "A small world model watches a ball go behind a wall. Does it still expect the ball to come out? I trained one from scratch on a laptop and tested it the way psychophysics tests a person.",
   "summary": "Lets anyone watch a world model guess each frame in the browser, break its physics with a finger, and see how surprised it is.",
   "repo": "https://github.com/abhaymettu/surprise-meter",
   "hero_image": {
@@ -27,8 +27,8 @@
     }
   ],
   "site": {
-    "card": "My probe of its memory won by drawing the hidden ball too bright.",
-    "blurb": "A small world model watches a ball go behind a wall. My probe of its state seemed to keep track of the ball for 22 frames against the model's 9. Then it beat an observer told the answer, 0.78 against 0.66, by drawing the ball too bright, so it can't say how much the state remembers.",
+    "card": "It goes on expecting a hidden ball to come back for about 9 frames.",
+    "blurb": "A small world model, trained only on pixels, watches a ball go behind a wall. It goes on expecting the ball back for about 9 frames, measured the way psychophysics tests a person. The model runs in your browser, where you can drag the ball and watch a meter show how strange each frame looks to it.",
     "group": "ml",
     "field": "ml",
     "eyebrow": "Recurrent world model · trained on pixels · psychophysics · MIT"

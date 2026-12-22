@@ -1,10 +1,10 @@
-# I tested a world model like an infant, and my probe cheated
+# I tested a world model the way psychologists test infants
 
 Infants look longer at an impossible event than at a lawful one, and that difference in looking is one way developmental psychology asks what a baby expects. Can a world model that predicts pixels be asked the same way? Show it a clip, then an impossible twin of that clip, and see which one costs it more.
 
 I trained small recurrent world models from scratch on a laptop, on nothing but next-frame pixels from a procedural world of balls and slabs. Then I measured them the way psychophysics measures a person, with matched pairs of clips, thresholds, and observers that know the laws as the yardstick.
 
-A probe of the model's state seemed to keep a hidden ball in view for 22 frames against the model's 9. Then on a frame where both clips share one state, the probe beat an observer told the answer, 0.78 against 0.66. It was putting 1.4 to 1.8 times the ball's light where the ball comes out, so it can win by drawing a brighter ball. It does not tell me how much extra memory the state holds.
+When a hidden ball is deleted, the model goes on favoring the clip where it comes back for about 9 frames. Along the way I found a check worth running on any memory probe: compare it with an observer who has been told the answer. A probe that beats that observer is winning on something other than memory.
 
 ## The deletion test
 
